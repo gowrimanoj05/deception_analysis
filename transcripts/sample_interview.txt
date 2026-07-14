@@ -1,0 +1,161 @@
+INTERVIEWER: Please state your full name for the record.
+SUBJECT: My name is Karan Mehta.
+
+INTERVIEWER: Age?
+SUBJECT: Thirty-one.
+
+INTERVIEWER: Occupation?
+SUBJECT: I'm an operations manager at WestBridge Logistics.
+
+INTERVIEWER: How long have you worked there?
+SUBJECT: Around... six years.
+
+INTERVIEWER: Did you know Vikram Shah?
+SUBJECT: Yeah, we worked together.
+
+INTERVIEWER: How would you describe your relationship with him?
+SUBJECT: Professional. We weren't exactly friends, but we got along.
+
+INTERVIEWER: When was the last time you saw him alive?
+SUBJECT: I think... Thursday evening, before I left work.
+
+INTERVIEWER: Around what time?
+SUBJECT: Maybe six. Six-fifteen. Somewhere around there.
+
+INTERVIEWER: Surveillance shows you leaving the building at 7:08 PM. Can you explain that?
+SUBJECT: Right... I forgot I went back upstairs to grab my charger.
+
+INTERVIEWER: Which office did you go to?
+SUBJECT: Mine. Just mine.
+
+INTERVIEWER: Did you speak to Vikram after returning upstairs?
+SUBJECT: No. I don't think he was there anymore.
+
+INTERVIEWER: Are you sure?
+SUBJECT: Pretty sure... yeah.
+
+INTERVIEWER: A security guard says he saw the two of you talking near the conference room.
+SUBJECT: Oh... right. It was just a quick conversation. I forgot about that.
+
+INTERVIEWER: What was the conversation about?
+SUBJECT: Nothing important. Just work stuff.
+
+INTERVIEWER: Can you be more specific?
+SUBJECT: We were discussing... inventory reports, I think.
+
+INTERVIEWER: "You think"?
+SUBJECT: It's been a few days. I don't remember every conversation.
+
+INTERVIEWER: Did either of you raise your voice?
+SUBJECT: No.
+
+INTERVIEWER: Multiple employees reported hearing an argument.
+SUBJECT: I wouldn't call it an argument. Maybe we disagreed a little.
+
+INTERVIEWER: What did you disagree about?
+SUBJECT: He said some shipment numbers didn't add up. I told him I'd look into it.
+
+INTERVIEWER: Was he accusing you of something?
+SUBJECT: No... I mean, not directly.
+
+INTERVIEWER: Did you have access to the warehouse accounts he was auditing?
+SUBJECT: Everyone in management had some level of access.
+
+INTERVIEWER: Did you personally approve the missing inventory transfers?
+SUBJECT: I don't remember approving anything unusual.
+
+INTERVIEWER: Financial records show your login was used.
+SUBJECT: Then someone must've used my computer while I was away.
+
+INTERVIEWER: Did you report unauthorized access?
+SUBJECT: No... because I didn't know about it.
+
+INTERVIEWER: Where were you between 7:10 and 8:00 PM?
+SUBJECT: Driving home.
+
+INTERVIEWER: Can anyone confirm that?
+SUBJECT: Not really. I was alone.
+
+INTERVIEWER: Did you stop anywhere?
+SUBJECT: I... grabbed coffee.
+
+INTERVIEWER: Which café?
+SUBJECT: I don't remember the name.
+
+INTERVIEWER: You don't remember the name of the café you visited three nights ago?
+SUBJECT: I don't usually pay attention to names.
+
+INTERVIEWER: Did you pay with cash or card?
+SUBJECT: Cash... I think.
+
+INTERVIEWER: Your bank records show no cash withdrawal for over a week.
+SUBJECT: Then maybe I used my card.
+
+INTERVIEWER: Your card wasn't used either.
+SUBJECT: Then maybe I didn't stop. Honestly, it's all blending together.
+
+INTERVIEWER: Your phone was turned off from 7:18 PM until 8:06 PM. Why?
+SUBJECT: Battery died.
+
+INTERVIEWER: Forensic analysis found the battery at sixty-eight percent when recovered.
+SUBJECT: I... I don't know then. Maybe it froze or something.
+
+INTERVIEWER: Did you enter the warehouse after leaving the office?
+SUBJECT: No.
+
+INTERVIEWER: Your vehicle was captured by a traffic camera entering the warehouse access road at 7:27 PM.
+SUBJECT: I must've taken a wrong turn.
+
+INTERVIEWER: It's a private road with no through traffic.
+SUBJECT: I was distracted.
+
+INTERVIEWER: Distracted by what?
+SUBJECT: I had a lot on my mind.
+
+INTERVIEWER: Did you meet anyone there?
+SUBJECT: No.
+
+INTERVIEWER: Your fingerprints were found on a flashlight recovered near the loading dock.
+SUBJECT: That flashlight belongs to the warehouse. I've used it before.
+
+INTERVIEWER: The prints appear to be recent.
+SUBJECT: I couldn't tell you when I last touched it.
+
+INTERVIEWER: Did Vikram threaten to report accounting irregularities?
+SUBJECT: He said he wanted answers. That's all.
+
+INTERVIEWER: Were you worried about losing your job?
+SUBJECT: Everyone worries about their job.
+
+INTERVIEWER: Did you owe anyone money?
+SUBJECT: Just normal bills.
+
+INTERVIEWER: Records show three overdue personal loans totaling nearly twelve lakh rupees.
+SUBJECT: I was managing them.
+
+INTERVIEWER: Did Vikram know about your financial situation?
+SUBJECT: I don't think so.
+
+INTERVIEWER: We found messages where you asked him not to "make this official." What did you mean?
+SUBJECT: I meant we should sort things out internally.
+
+INTERVIEWER: What exactly needed sorting out?
+SUBJECT: Misunderstandings.
+
+INTERVIEWER: About missing inventory?
+SUBJECT: About... everything. Work had been stressful.
+
+INTERVIEWER: When did you first learn Vikram was dead?
+SUBJECT: Friday morning, from HR.
+
+INTERVIEWER: Witnesses say you appeared unusually calm.
+SUBJECT: People react differently.
+
+INTERVIEWER: Is there anything you've told us today that isn't completely accurate?
+SUBJECT: No. I've told you what I remember.
+
+INTERVIEWER: Even though your timeline changed several times?
+SUBJECT: I corrected myself when I remembered more. That's all.
+
+INTERVIEWER: Is there anything else you'd like to add?
+SUBJECT: I didn't kill Vikram. I know this looks bad, but I didn't do it.

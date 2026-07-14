@@ -1,0 +1,382 @@
+══════════════════════════════════════════════════════════════════════
+  BEHAVIORAL DECEPTION ANALYSIS REPORT
+  Multimodal Behavioral Signal Analysis System
+══════════════════════════════════════════════════════════════════════
+  Date Generated : 2026-07-13 16:03:47
+  Total Turns    : 8
+  Total Words    : 221
+  Analysis Model : RoBERTa-base + Lexicon + Behavioral
+══════════════════════════════════════════════════════════════════════
+
+──────────────────────────────────────────────────────────────────────
+  OVERALL RISK ASSESSMENT
+──────────────────────────────────────────────────────────────────────
+
+  Risk Score  :  0.35 / 1.00
+  Risk Level  :  MODERATE
+
+  Assessment  :  Multiple behavioral signals detected across independent channels. Responses show patterns consistent with stress, evasion, or strategic message management. Further investigation recommended.
+
+  Risk Meter  :  [██████████░░░░░░░░░░░░░░░░░░░░]  35%
+
+──────────────────────────────────────────────────────────────────────
+  WHAT THIS MEANS
+──────────────────────────────────────────────────────────────────────
+
+  This system analyzes written interview transcripts for
+  behavioral signals linked to deception, cognitive load,
+  and strategic manipulation — based on four established
+  behavioral science theories:
+
+  • Cognitive Load Theory — lying creates mental overload,
+    detectable through language simplification and hedging
+  • Leakage Theory — deception leaks through involuntary
+    behavioral cues in language and response patterns
+  • Linguistic Deception Indicators — research-backed word
+    usage patterns that differ between truthful and deceptive
+    statements (Vrij 2008, Newman et al. 2003)
+  • Strategic Manipulation Signals — evasion, deflection,
+    and over-explanation as conscious avoidance strategies
+
+  IMPORTANT: This report is a decision-support tool, not a
+  definitive lie detector. All findings should be considered
+  alongside other evidence and professional judgment.
+
+──────────────────────────────────────────────────────────────────────
+  KEY FINDINGS
+──────────────────────────────────────────────────────────────────────
+
+  1. Highest risk turn: Turn 8 (closing question, risk=0.41) 
+
+  2. Escalating signals across conversation: drift score 
+
+  3. Direct questions avoided at turns: [3, 8] 
+
+  4. Manipulation spikes at turns: [4, 5, 8] 
+
+  5. Trajectory: Escalating signals detected: drift score. Volatile 
+     (unstable) signals: manipulation score. Spike events in: 
+     deception score, drift score, evasion score. Risk elevated at 
+     conversation end. 
+
+
+──────────────────────────────────────────────────────────────────────
+  HOW SUBJECT RESPONDED TO DIFFERENT QUESTION TYPES
+──────────────────────────────────────────────────────────────────────
+
+  Question Type       Avg Risk Level         Turns  Interpretation
+  ────────────────── ───────── ──────────── ──────  ────────────────────
+  closing                0.407 MODERATE          1  Strategic summary behavior
+  financial              0.306 LOW               2  High financial question stress
+  relational             0.258 LOW               1  Uncomfortable with relationship questions
+  identity               0.241 LOW               3  Evasive about personal involvement
+  accusatory             0.228 LOW               1  Defensive under direct accusation
+
+
+──────────────────────────────────────────────────────────────────────
+  TURN-BY-TURN BEHAVIORAL ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  ┌─ TURN 1 ─── IDENTITY QUESTION ─── MINIMAL RISK (0.13) ██
+  │
+  │  Question:
+  │    Can you state your name and your role at the company?
+  │
+  │  Response (preview):
+  │    My name is David Mercer. I'm the senior accounts manager.
+  │    I've been in this role...
+  │
+  │  Analysis:
+  │    Turn 1 shows MINIMAL deception risk (score: 0.13) on a
+  │    identity question. No significant behavioral signals
+  │    detected.
+  │
+  │  Signals detected:
+  │    evasion              [▮▮▯▯▯▯▯▯▯▯] 0.22 LOW
+  │    cognitive load       [▮▯▯▯▯▯▯▯▯▯] 0.20 MINIMAL
+  │    topic drift          [▮▯▯▯▯▯▯▯▯▯] 0.14 MINIMAL
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 2 ─── RELATIONAL QUESTION ─── LOW RISK (0.26) █████
+  │
+  │  Question:
+  │    How would you describe your relationship with the finance
+  │    team?
+  │
+  │  Response (preview):
+  │    It's perfectly fine. I mean, I don't understand why anyone
+  │    would suggest otherwi...
+  │
+  │  Analysis:
+  │    Turn 2 shows LOW deception risk (score: 0.26) on a
+  │    relational question. Signals detected: deflection phrases
+  │    detected (1).
+  │
+  │  Signals detected:
+  │    evasion              [▮▮▮▯▯▯▯▯▯▯] 0.40 MODERATE
+  │    topic drift          [▮▮▮▯▯▯▯▯▯▯] 0.38 MODERATE
+  │    cognitive load       [▮▮▯▯▯▯▯▯▯▯] 0.30 LOW
+  │
+  │  Behavioral flags:
+  │    ⚑  deflection phrases detected (1)
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 3 ─── IDENTITY QUESTION ─── LOW RISK (0.24) ████
+  │
+  │  Question:
+  │    Are you familiar with a vendor called Meridian Consulting?
+  │
+  │  Response (preview):
+  │    I may have come across that name at some point. I'd need to
+  │    check our records to...
+  │
+  │  Analysis:
+  │    Turn 3 shows LOW deception risk (score: 0.24) on a identity
+  │    question. Signals detected: topic drift from question;
+  │    evasive response pattern; direct question received no direct
+  │    answer. Subject did not provide a direct answer to a yes/no
+  │    question — a strong evasion indicator.
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▮▮▯▯▯▯] 0.62 MODERATE
+  │    evasion              [▮▮▮▮▯▯▯▯▯▯] 0.48 MODERATE
+  │    cognitive load       [▮▯▯▯▯▯▯▯▯▯] 0.15 MINIMAL
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  │    ⚑  evasive response pattern
+  │    ⚑  direct question received no direct answer
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 4 ─── FINANCIAL QUESTION ─── LOW RISK (0.34) ██████
+  │
+  │  Question:
+  │    Our records show you approved fourteen payments to Meridian
+  │    totaling $280,000. Can you explain those?
+  │
+  │  Response (preview):
+  │    Well, I mean, there are a lot of vendors we work with and I
+  │    always follow the co...
+  │
+  │  Analysis:
+  │    Turn 4 shows LOW deception risk (score: 0.34) on a financial
+  │    question. Signals detected: topic drift from question;
+  │    manipulation / over-explanation; manipulation score
+  │    significantly above baseline (+0.36). Response showed
+  │    over-explanation or deflection, suggesting strategic message
+  │    management.
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▯▯▯▯▯▯] 0.50 MODERATE
+  │    manipulation         [▮▮▮▮▯▯▯▯▯▯] 0.45 MODERATE
+  │    evasion              [▮▮▮▯▯▯▯▯▯▯] 0.35 MODERATE
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  │    ⚑  manipulation / over-explanation
+  │    ⚑  manipulation score significantly above baseline (+0.36)
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 5 ─── IDENTITY QUESTION ─── MODERATE RISK (0.36) ███████
+  │
+  │  Question:
+  │    Did you personally know anyone at Meridian Consulting?
+  │
+  │  Response (preview):
+  │    Why would that be relevant to anything? I work with many
+  │    vendors. That's literal...
+  │
+  │  Analysis:
+  │    Turn 5 shows MODERATE deception risk (score: 0.36) on a
+  │    identity question. Signals detected: topic drift from
+  │    question; evasive response pattern; manipulation /
+  │    over-explanation.
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▯▯▯▯▯▯] 0.50 MODERATE
+  │    evasion              [▮▮▮▮▯▯▯▯▯▯] 0.44 MODERATE
+  │    manipulation         [▮▮▮▯▯▯▯▯▯▯] 0.40 MODERATE
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  │    ⚑  evasive response pattern
+  │    ⚑  manipulation / over-explanation
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 6 ─── ACCUSATORY QUESTION ─── LOW RISK (0.23) ████
+  │
+  │  Question:
+  │    We found that Meridian shares an address with your brother's
+  │    residence. Were you aware of that?
+  │
+  │  Response (preview):
+  │    No. I was not aware of that. I never checked addresses. I
+  │    just processed invoice...
+  │
+  │  Analysis:
+  │    Turn 6 shows LOW deception risk (score: 0.23) on a
+  │    accusatory question. Signals detected: topic drift from
+  │    question; high negation usage (over-denial pattern).
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▯▯▯▯▯▯] 0.49 MODERATE
+  │    deception score      [▮▮▮▯▯▯▯▯▯▯] 0.30 LOW
+  │    evasion              [▮▮▯▯▯▯▯▯▯▯] 0.24 LOW
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  │    ⚑  high negation usage (over-denial pattern)
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 7 ─── FINANCIAL QUESTION ─── LOW RISK (0.28) █████
+  │
+  │  Question:
+  │    The invoices had no delivery records or work product
+  │    attached. How do you explain that?
+  │
+  │  Response (preview):
+  │    Consulting work doesn't always produce a tangible output.
+  │    That's the nature of s...
+  │
+  │  Analysis:
+  │    Turn 7 shows LOW deception risk (score: 0.28) on a financial
+  │    question. Signals detected: topic drift from question.
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▯▯▯▯▯▯] 0.49 MODERATE
+  │    evasion              [▮▮▮▯▯▯▯▯▯▯] 0.34 LOW
+  │    deception score      [▮▮▮▯▯▯▯▯▯▯] 0.33 LOW
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  └──────────────────────────────────────────────────────────────
+
+  ┌─ TURN 8 ─── CLOSING QUESTION ─── MODERATE RISK (0.41) ████████
+  │
+  │  Question:
+  │    Is there anything else you'd like to tell us?
+  │
+  │  Response (preview):
+  │    I've said everything I need to say. I followed all
+  │    procedures correctly. I think...
+  │
+  │  Analysis:
+  │    Turn 8 shows MODERATE deception risk (score: 0.41) on a
+  │    closing question. Signals detected: topic drift from
+  │    question; evasive response pattern; manipulation /
+  │    over-explanation. Subject did not provide a direct answer to
+  │    a yes/no question — a strong evasion indicator. Response
+  │    showed over-explanation or deflection, suggesting strategic
+  │    message management.
+  │
+  │  Signals detected:
+  │    topic drift          [▮▮▮▮▮▮▯▯▯▯] 0.62 MODERATE
+  │    manipulation         [▮▮▮▮▮▮▯▯▯▯] 0.62 MODERATE
+  │    evasion              [▮▮▮▮▯▯▯▯▯▯] 0.48 MODERATE
+  │
+  │  Behavioral flags:
+  │    ⚑  topic drift from question
+  │    ⚑  evasive response pattern
+  │    ⚑  manipulation / over-explanation
+  └──────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  ALL BEHAVIORAL FLAGS DETECTED
+──────────────────────────────────────────────────────────────────────
+
+  These are specific behavioral signals that crossed
+  significance thresholds during the conversation:
+
+  ⚑  deflection phrases detected (1)
+     → Subject used phrases to redirect the conversation
+
+  ⚑  topic drift from question
+     → Response content drifted away from what was asked
+
+  ⚑  evasive response pattern
+     → Subject avoided directly addressing the question
+
+  ⚑  direct question received no direct answer
+     → Yes/no question was not answered directly
+
+  ⚑  drift score significantly above baseline (+0.36)
+
+  ⚑  manipulation / over-explanation
+     → Excessive justification or deflection detected
+
+  ⚑  manipulation score significantly above baseline (+0.36)
+
+  ⚑  manipulation score significantly above baseline (+0.31)
+
+  ⚑  high negation usage (over-denial pattern)
+     → Unusually high frequency of denial language
+
+  ⚑  manipulation score significantly above baseline (+0.54)
+
+
+──────────────────────────────────────────────────────────────────────
+  SIGNAL TRENDS ACROSS CONVERSATION
+──────────────────────────────────────────────────────────────────────
+
+  How did behavioral signals change as the interview progressed?
+
+  →  Deception Score           Signals remained CONSISTENT throughout
+  →  Cognitive Load            Signals remained CONSISTENT throughout
+  ↑  Drift Score               Signals INCREASED — behavior worsened under questioning
+  →  Evasion Score             Signals remained CONSISTENT throughout
+  ↕  Manipulation Score        Signals were UNPREDICTABLE — spiked at specific questions
+  →  Deception Risk            Signals remained CONSISTENT throughout
+
+
+──────────────────────────────────────────────────────────────────────
+  SIGNIFICANT SPIKE EVENTS
+──────────────────────────────────────────────────────────────────────
+
+  Turns where signals jumped significantly above
+  the subject's own baseline (early interview behavior):
+
+  • Deception Score              spiked at: Turn 4, Turn 6, Turn 7
+  • Drift Score                  spiked at: Turn 3, Turn 4, Turn 5, Turn 6, Turn 7, Turn 8
+  • Evasion Score                spiked at: Turn 3, Turn 8
+  • Manipulation Score           spiked at: Turn 4, Turn 5, Turn 8
+  • Deception Risk               spiked at: Turn 5, Turn 8
+
+──────────────────────────────────────────────────────────────────────
+  RECOMMENDATIONS FOR FOLLOW-UP
+──────────────────────────────────────────────────────────────────────
+
+  ■  FURTHER QUESTIONING RECOMMENDED
+
+  The behavioral patterns detected suggest the following
+  areas should be explored in follow-up interviews:
+
+  1. Re-examine responses at Turns 4, 5, 8 —
+     over-explanation detected, suggesting possible
+     scripted or rehearsed narrative.
+
+  2. Follow up on unanswered questions at Turns 3, 8 —
+     direct yes/no questions received indirect responses.
+
+  3. Probe topic changes at Turns 3, 4, 5 —
+     subject's responses diverged significantly from
+     the question content asked.
+
+  4. Focus additional questioning on CLOSING topics —
+     these produced the highest average behavioral
+     stress response in this interview.
+
+
+══════════════════════════════════════════════════════════════════════
+  DISCLAIMER
+──────────────────────────────────────────────────────────────────────
+  This analysis is generated by an automated behavioral
+  signal detection system and should be used as a
+  supplementary tool only. It does not constitute legal
+  evidence, psychological diagnosis, or a definitive
+  determination of truthfulness or deception.
+  All findings must be interpreted by qualified
+  professionals in the appropriate context.
+
+  System: Multimodal Behavioral Deception Analysis v1.0
+  Generated: 2026-07-13 16:03:47
+══════════════════════════════════════════════════════════════════════

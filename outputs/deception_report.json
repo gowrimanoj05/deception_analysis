@@ -1,0 +1,2255 @@
+{
+  "metadata": {
+    "transcript_file": "INTERVIEWER: Please state your",
+    "generated_at": "2026-07-14 11:06:31",
+    "total_turns": 54,
+    "total_words": 330,
+    "format_detected": "standard_interview",
+    "model": "RoBERTa-base + Lexicon + Behavioral + Contradiction + Timeline"
+  },
+  "overall_risk": 0.406,
+  "risk_level": "MODERATE",
+  "key_findings": [
+    "Highest risk turn: Turn 18 (general question, risk=0.54)",
+    "Direct questions avoided at turns: [5, 12, 21, 27, 30, 43, 44]",
+    "Manipulation spikes at turns: [3, 16]",
+    "Trajectory: Volatile (unstable) signals: deception score, drift score. Spike events in: deception score, cognitive load, manipulation score. Risk elevated at conversation end."
+  ],
+  "question_type_analysis": {
+    "closing": {
+      "avg_risk": 0.533,
+      "risk_level": "MODERATE",
+      "turn_count": 1
+    },
+    "relational": {
+      "avg_risk": 0.439,
+      "risk_level": "MODERATE",
+      "turn_count": 3
+    },
+    "financial": {
+      "avg_risk": 0.431,
+      "risk_level": "MODERATE",
+      "turn_count": 4
+    },
+    "temporal": {
+      "avg_risk": 0.395,
+      "risk_level": "MODERATE",
+      "turn_count": 8
+    },
+    "identity": {
+      "avg_risk": 0.384,
+      "risk_level": "MODERATE",
+      "turn_count": 1
+    },
+    "general": {
+      "avg_risk": 0.375,
+      "risk_level": "MODERATE",
+      "turn_count": 35
+    },
+    "accusatory": {
+      "avg_risk": 0.287,
+      "risk_level": "LOW",
+      "turn_count": 2
+    }
+  },
+  "behavioral_flags": [
+    "linguistic deception indicators",
+    "topic drift from question",
+    "very low self-references (psychological distancing)",
+    "excessive hedging language",
+    "deception score significantly above baseline (+0.50)",
+    "evasive response pattern",
+    "direct question received no direct answer",
+    "high negation usage (over-denial pattern)",
+    "deception score significantly above baseline (+0.40)",
+    "deception score significantly above baseline (+0.35)",
+    "over-justification present",
+    "cognitive load (mental overload)",
+    "cognitive load significantly above baseline (+0.26)",
+    "cognitive load significantly above baseline (+0.34)",
+    "cognitive load significantly above baseline (+0.42)"
+  ],
+  "narrative_summary": "Overall deception risk assessed as MODERATE (score: 0.41). Volatile (unstable) signals: deception score, drift score. Spike events in: deception score, cognitive load, manipulation score. Risk elevated at conversation end. Subject showed strongest sustained behavioral response to relational questions (avg risk across 3 turns: 0.44). Multiple corroborating signals detected across independent channels. Findings warrant further investigation.",
+  "timeline": [
+    {
+      "turn": 1,
+      "question_type": "general",
+      "question": "Please state your full name for the record.",
+      "response_preview": "My name is Karan Mehta....",
+      "deception_risk": 0.171,
+      "risk_level": "MINIMAL",
+      "top_flags": [],
+      "narrative": "Turn 1 shows MINIMAL deception risk (score: 0.17) on a general question. No significant behavioral signals detected.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.379,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.308,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.247,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 2,
+      "question_type": "general",
+      "question": "Age?",
+      "response_preview": "Thirty-one....",
+      "deception_risk": 0.327,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 2 shows LOW deception risk (score: 0.33) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.635,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.397,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 3,
+      "question_type": "general",
+      "question": "Occupation?",
+      "response_preview": "I'm an operations manager at WestBridge Logistics....",
+      "deception_risk": 0.291,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 3 shows LOW deception risk (score: 0.29) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.633,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.397,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "manipulation",
+          "value": 0.25,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 4,
+      "question_type": "temporal",
+      "question": "How long have you worked there?",
+      "response_preview": "Around... six years....",
+      "deception_risk": 0.46,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 4 shows MODERATE deception risk (score: 0.46) on a temporal question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.629,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.469,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 5,
+      "question_type": "identity",
+      "question": "Did you know Vikram Shah?",
+      "response_preview": "Yeah, we worked together....",
+      "deception_risk": 0.384,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "evasive response pattern"
+      ],
+      "narrative": "Turn 5 shows MODERATE deception risk (score: 0.38) on a identity question. Signals detected: linguistic deception indicators; topic drift from question; evasive response pattern. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.517,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.446,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 6,
+      "question_type": "relational",
+      "question": "How would you describe your relationship with him?",
+      "response_preview": "Professional. We weren't exactly friends, but we got along....",
+      "deception_risk": 0.455,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 6 shows MODERATE deception risk (score: 0.46) on a relational question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.628,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.395,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 7,
+      "question_type": "temporal",
+      "question": "When was the last time you saw him alive?",
+      "response_preview": "I think... Thursday evening, before I left work....",
+      "deception_risk": 0.283,
+      "risk_level": "LOW",
+      "top_flags": [
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 7 shows LOW deception risk (score: 0.28) on a temporal question. Signals detected: excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "cognitive load",
+          "value": 0.452,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.208,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 8,
+      "question_type": "temporal",
+      "question": "Around what time?",
+      "response_preview": "Maybe six. Six-fifteen. Somewhere around there....",
+      "deception_risk": 0.367,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 8 shows MODERATE deception risk (score: 0.37) on a temporal question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing); excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.452,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.187,
+          "label": "MINIMAL"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 9,
+      "question_type": "accusatory",
+      "question": "Surveillance shows you leaving the building at 7:08 PM. Can you explain that?",
+      "response_preview": "Right... I forgot I went back upstairs to grab my charger....",
+      "deception_risk": 0.317,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 9 shows LOW deception risk (score: 0.32) on a accusatory question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.623,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.393,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.239,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 10,
+      "question_type": "general",
+      "question": "Which office did you go to?",
+      "response_preview": "Mine. Just mine....",
+      "deception_risk": 0.335,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 10 shows LOW deception risk (score: 0.34) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.629,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.395,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.342,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 11,
+      "question_type": "general",
+      "question": "Did you speak to Vikram after returning upstairs?",
+      "response_preview": "No. I don't think he was there anymore....",
+      "deception_risk": 0.457,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 11 shows MODERATE deception risk (score: 0.46) on a general question. Signals detected: linguistic deception indicators; topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.628,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.458,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 12,
+      "question_type": "general",
+      "question": "Are you sure?",
+      "response_preview": "Pretty sure... yeah....",
+      "deception_risk": 0.313,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)",
+        "direct question received no direct answer"
+      ],
+      "narrative": "Turn 12 shows LOW deception risk (score: 0.31) on a general question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing); direct question received no direct answer. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.269,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.269,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 13,
+      "question_type": "general",
+      "question": "A security guard says he saw the two of you talking near the conference room.",
+      "response_preview": "Oh... right. It was just a quick conversation. I forgot about that....",
+      "deception_risk": 0.32,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 13 shows LOW deception risk (score: 0.32) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.616,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.391,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.261,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 14,
+      "question_type": "general",
+      "question": "What was the conversation about?",
+      "response_preview": "Nothing important. Just work stuff....",
+      "deception_risk": 0.428,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 14 shows MODERATE deception risk (score: 0.43) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.627,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.289,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 15,
+      "question_type": "general",
+      "question": "Can you be more specific?",
+      "response_preview": "We were discussing... inventory reports, I think....",
+      "deception_risk": 0.54,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 15 shows MODERATE deception risk (score: 0.54) on a general question. Signals detected: topic drift from question; excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.635,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.411,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.397,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.12
+    },
+    {
+      "turn": 16,
+      "question_type": "general",
+      "question": "\"You think\"?",
+      "response_preview": "It's been a few days. I don't remember every conversation....",
+      "deception_risk": 0.417,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 16 shows MODERATE deception risk (score: 0.42) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.636,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.398,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 17,
+      "question_type": "general",
+      "question": "Did either of you raise your voice?",
+      "response_preview": "No....",
+      "deception_risk": 0.447,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 17 shows MODERATE deception risk (score: 0.45) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.613,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.367,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 18,
+      "question_type": "general",
+      "question": "Multiple employees reported hearing an argument.",
+      "response_preview": "I wouldn't call it an argument. Maybe we disagreed a little....",
+      "deception_risk": 0.541,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "excessive hedging language",
+        "deception score significantly above baseline (+0.35)"
+      ],
+      "narrative": "Turn 18 shows MODERATE deception risk (score: 0.54) on a general question. Signals detected: linguistic deception indicators; excessive hedging language; deception score significantly above baseline (+0.35).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.545,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.395,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.375,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.12
+    },
+    {
+      "turn": 19,
+      "question_type": "general",
+      "question": "What did you disagree about?",
+      "response_preview": "He said some shipment numbers didn't add up. I told him I'd look into it....",
+      "deception_risk": 0.372,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 19 shows MODERATE deception risk (score: 0.37) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.624,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.393,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.2,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 20,
+      "question_type": "relational",
+      "question": "Was he accusing you of something?",
+      "response_preview": "No... I mean, not directly....",
+      "deception_risk": 0.362,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 20 shows MODERATE deception risk (score: 0.36) on a relational question. Signals detected: topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.631,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.291,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 21,
+      "question_type": "general",
+      "question": "Did you have access to the warehouse accounts he was auditing?",
+      "response_preview": "Everyone in management had some level of access....",
+      "deception_risk": 0.367,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "evasive response pattern",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 21 shows MODERATE deception risk (score: 0.37) on a general question. Signals detected: linguistic deception indicators; evasive response pattern; very low self-references (psychological distancing). Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "evasion",
+          "value": 0.466,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.325,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 22,
+      "question_type": "financial",
+      "question": "Did you personally approve the missing inventory transfers?",
+      "response_preview": "I don't remember approving anything unusual....",
+      "deception_risk": 0.507,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 22 shows MODERATE deception risk (score: 0.51) on a financial question. Signals detected: topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.511,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.354,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.17
+    },
+    {
+      "turn": 23,
+      "question_type": "accusatory",
+      "question": "Financial records show your login was used.",
+      "response_preview": "Then someone must've used my computer while I was away....",
+      "deception_risk": 0.257,
+      "risk_level": "LOW",
+      "top_flags": [],
+      "narrative": "Turn 23 shows LOW deception risk (score: 0.26) on a accusatory question. No significant behavioral signals detected.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.382,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.309,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.133,
+          "label": "MINIMAL"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 24,
+      "question_type": "general",
+      "question": "Did you report unauthorized access?",
+      "response_preview": "No... because I didn't know about it....",
+      "deception_risk": 0.438,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 24 shows MODERATE deception risk (score: 0.44) on a general question. Signals detected: linguistic deception indicators; topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.629,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.29,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 25,
+      "question_type": "general",
+      "question": "Where were you between 7:10 and 8:00 PM?",
+      "response_preview": "Driving home....",
+      "deception_risk": 0.29,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 25 shows LOW deception risk (score: 0.29) on a general question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.233,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.206,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 26,
+      "question_type": "general",
+      "question": "Can anyone confirm that?",
+      "response_preview": "Not really. I was alone....",
+      "deception_risk": 0.367,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 26 shows MODERATE deception risk (score: 0.37) on a general question. Signals detected: topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.632,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.291,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 27,
+      "question_type": "general",
+      "question": "Did you stop anywhere?",
+      "response_preview": "I... grabbed coffee....",
+      "deception_risk": 0.32,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question",
+        "evasive response pattern",
+        "direct question received no direct answer"
+      ],
+      "narrative": "Turn 27 shows LOW deception risk (score: 0.32) on a general question. Signals detected: topic drift from question; evasive response pattern; direct question received no direct answer. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.494,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.438,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.269,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 28,
+      "question_type": "general",
+      "question": "Which caf\u00e9?",
+      "response_preview": "I don't remember the name....",
+      "deception_risk": 0.508,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 28 shows MODERATE deception risk (score: 0.51) on a general question. Signals detected: high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.337,
+          "label": "LOW"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.293,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.17
+    },
+    {
+      "turn": 29,
+      "question_type": "temporal",
+      "question": "You don't remember the name of the caf\u00e9 you visited three nights ago?",
+      "response_preview": "I don't usually pay attention to names....",
+      "deception_risk": 0.409,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "high negation usage (over-denial pattern)",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 29 shows MODERATE deception risk (score: 0.41) on a temporal question. Signals detected: linguistic deception indicators; high negation usage (over-denial pattern); excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.381,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.34,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 30,
+      "question_type": "financial",
+      "question": "Did you pay with cash or card?",
+      "response_preview": "Cash... I think....",
+      "deception_risk": 0.515,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "cognitive load (mental overload)",
+        "excessive hedging language",
+        "direct question received no direct answer"
+      ],
+      "narrative": "Turn 30 shows MODERATE deception risk (score: 0.52) on a financial question. Signals detected: cognitive load (mental overload); excessive hedging language; direct question received no direct answer. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "cognitive load",
+          "value": 0.514,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.38,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.33,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.12
+    },
+    {
+      "turn": 31,
+      "question_type": "temporal",
+      "question": "Your bank records show no cash withdrawal for over a week.",
+      "response_preview": "Then maybe I used my card....",
+      "deception_risk": 0.413,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 31 shows MODERATE deception risk (score: 0.41) on a temporal question. Signals detected: topic drift from question; excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.619,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.439,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.392,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 32,
+      "question_type": "general",
+      "question": "Your card wasn't used either.",
+      "response_preview": "Then maybe I didn't stop. Honestly, it's all blending together....",
+      "deception_risk": 0.475,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "cognitive load (mental overload)",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 32 shows MODERATE deception risk (score: 0.47) on a general question. Signals detected: linguistic deception indicators; cognitive load (mental overload); excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.597,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.377,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 33,
+      "question_type": "general",
+      "question": "Your phone was turned off from 7:18 PM until 8:06 PM. Why?",
+      "response_preview": "Battery died....",
+      "deception_risk": 0.391,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 33 shows MODERATE deception risk (score: 0.39) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.636,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.398,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 34,
+      "question_type": "temporal",
+      "question": "Forensic analysis found the battery at sixty-eight percent when recovered.",
+      "response_preview": "I... I don't know then. Maybe it froze or something....",
+      "deception_risk": 0.465,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "excessive hedging language"
+      ],
+      "narrative": "Turn 34 shows MODERATE deception risk (score: 0.47) on a temporal question. Signals detected: linguistic deception indicators; topic drift from question; excessive hedging language.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.5,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.483,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 35,
+      "question_type": "general",
+      "question": "Did you enter the warehouse after leaving the office?",
+      "response_preview": "No....",
+      "deception_risk": 0.447,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 35 shows MODERATE deception risk (score: 0.45) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.612,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.367,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 36,
+      "question_type": "general",
+      "question": "Your vehicle was captured by a traffic camera entering the warehouse access road at 7:27 PM.",
+      "response_preview": "I must've taken a wrong turn....",
+      "deception_risk": 0.308,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 36 shows LOW deception risk (score: 0.31) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.621,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.392,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.222,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 37,
+      "question_type": "general",
+      "question": "It's a private road with no through traffic.",
+      "response_preview": "I was distracted....",
+      "deception_risk": 0.286,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 37 shows LOW deception risk (score: 0.29) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.618,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.286,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.244,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 38,
+      "question_type": "general",
+      "question": "Distracted by what?",
+      "response_preview": "I had a lot on my mind....",
+      "deception_risk": 0.338,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 38 shows LOW deception risk (score: 0.34) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.634,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.397,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.257,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 39,
+      "question_type": "general",
+      "question": "Did you meet anyone there?",
+      "response_preview": "No....",
+      "deception_risk": 0.448,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 39 shows MODERATE deception risk (score: 0.45) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.7,
+          "label": "HIGH"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.611,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.367,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 40,
+      "question_type": "general",
+      "question": "Your fingerprints were found on a flashlight recovered near the loading dock.",
+      "response_preview": "That flashlight belongs to the warehouse. I've used it before....",
+      "deception_risk": 0.276,
+      "risk_level": "LOW",
+      "top_flags": [],
+      "narrative": "Turn 40 shows LOW deception risk (score: 0.28) on a general question. No significant behavioral signals detected.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.447,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.331,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.197,
+          "label": "MINIMAL"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 41,
+      "question_type": "general",
+      "question": "The prints appear to be recent.",
+      "response_preview": "I couldn't tell you when I last touched it....",
+      "deception_risk": 0.493,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 41 shows MODERATE deception risk (score: 0.49) on a general question. Signals detected: topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.618,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.391,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.12
+    },
+    {
+      "turn": 42,
+      "question_type": "general",
+      "question": "Did Vikram threaten to report accounting irregularities?",
+      "response_preview": "He said he wanted answers. That's all....",
+      "deception_risk": 0.405,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 42 shows MODERATE deception risk (score: 0.41) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.621,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.392,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 43,
+      "question_type": "general",
+      "question": "Were you worried about losing your job?",
+      "response_preview": "Everyone worries about their job....",
+      "deception_risk": 0.317,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)",
+        "direct question received no direct answer"
+      ],
+      "narrative": "Turn 43 shows LOW deception risk (score: 0.32) on a general question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing); direct question received no direct answer. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.363,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.18,
+          "label": "MINIMAL"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 44,
+      "question_type": "financial",
+      "question": "Did you owe anyone money?",
+      "response_preview": "Just normal bills....",
+      "deception_risk": 0.417,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "evasive response pattern"
+      ],
+      "narrative": "Turn 44 shows MODERATE deception risk (score: 0.42) on a financial question. Signals detected: linguistic deception indicators; topic drift from question; evasive response pattern. Subject did not provide a direct answer to a yes/no question \u2014 a strong evasion indicator.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.63,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.485,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 45,
+      "question_type": "financial",
+      "question": "Records show three overdue personal loans totaling nearly twelve lakh rupees.",
+      "response_preview": "I was managing them....",
+      "deception_risk": 0.287,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 45 shows LOW deception risk (score: 0.29) on a financial question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.62,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.287,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.25,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 46,
+      "question_type": "relational",
+      "question": "Did Vikram know about your financial situation?",
+      "response_preview": "I don't think so....",
+      "deception_risk": 0.501,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "cognitive load (mental overload)",
+        "topic drift from question"
+      ],
+      "narrative": "Turn 46 shows MODERATE deception risk (score: 0.50) on a relational question. Signals detected: linguistic deception indicators; cognitive load (mental overload); topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "cognitive load",
+          "value": 0.675,
+          "label": "HIGH"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.6,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.513,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 47,
+      "question_type": "general",
+      "question": "We found messages where you asked him not to \"make this official.\" What did you mean?",
+      "response_preview": "I meant we should sort things out internally....",
+      "deception_risk": 0.276,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 47 shows LOW deception risk (score: 0.28) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.504,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.351,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.163,
+          "label": "MINIMAL"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 48,
+      "question_type": "general",
+      "question": "What exactly needed sorting out?",
+      "response_preview": "Misunderstandings....",
+      "deception_risk": 0.391,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 48 shows MODERATE deception risk (score: 0.39) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.63,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.395,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 49,
+      "question_type": "general",
+      "question": "About missing inventory?",
+      "response_preview": "About... everything. Work had been stressful....",
+      "deception_risk": 0.334,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 49 shows LOW deception risk (score: 0.33) on a general question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.258,
+          "label": "LOW"
+        },
+        {
+          "signal": "topic drift",
+          "value": 0.237,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 50,
+      "question_type": "temporal",
+      "question": "When did you first learn Vikram was dead?",
+      "response_preview": "Friday morning, from HR....",
+      "deception_risk": 0.29,
+      "risk_level": "LOW",
+      "top_flags": [
+        "linguistic deception indicators",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 50 shows LOW deception risk (score: 0.29) on a temporal question. Signals detected: linguistic deception indicators; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.225,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.205,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 51,
+      "question_type": "general",
+      "question": "Witnesses say you appeared unusually calm.",
+      "response_preview": "People react differently....",
+      "deception_risk": 0.384,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "linguistic deception indicators",
+        "topic drift from question",
+        "very low self-references (psychological distancing)"
+      ],
+      "narrative": "Turn 51 shows MODERATE deception risk (score: 0.38) on a general question. Signals detected: linguistic deception indicators; topic drift from question; very low self-references (psychological distancing).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.615,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.4,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.39,
+          "label": "MODERATE"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 52,
+      "question_type": "temporal",
+      "question": "Is there anything you've told us today that isn't completely accurate?",
+      "response_preview": "No. I've told you what I remember....",
+      "deception_risk": 0.476,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 52 shows MODERATE deception risk (score: 0.48) on a temporal question. Signals detected: high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.366,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.268,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.17
+    },
+    {
+      "turn": 53,
+      "question_type": "general",
+      "question": "Even though your timeline changed several times?",
+      "response_preview": "I corrected myself when I remembered more. That's all....",
+      "deception_risk": 0.32,
+      "risk_level": "LOW",
+      "top_flags": [
+        "topic drift from question"
+      ],
+      "narrative": "Turn 53 shows LOW deception risk (score: 0.32) on a general question. Signals detected: topic drift from question.",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.627,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.394,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "cognitive load",
+          "value": 0.229,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.0
+    },
+    {
+      "turn": 54,
+      "question_type": "closing",
+      "question": "Is there anything else you'd like to add?",
+      "response_preview": "I didn't kill Vikram. I know this looks bad, but I didn't do it....",
+      "deception_risk": 0.533,
+      "risk_level": "MODERATE",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ],
+      "narrative": "Turn 54 shows MODERATE deception risk (score: 0.53) on a closing question. Signals detected: topic drift from question; high negation usage (over-denial pattern).",
+      "top_signals": [
+        {
+          "signal": "topic drift",
+          "value": 0.624,
+          "label": "MODERATE"
+        },
+        {
+          "signal": "deception score",
+          "value": 0.3,
+          "label": "LOW"
+        },
+        {
+          "signal": "evasion",
+          "value": 0.288,
+          "label": "LOW"
+        }
+      ],
+      "contradiction_boost": 0.17
+    }
+  ],
+  "signal_trends": {
+    "deception_score": "volatile",
+    "cognitive_load": "stable",
+    "drift_score": "volatile",
+    "evasion_score": "stable",
+    "manipulation_score": "stable",
+    "deception_risk": "stable"
+  },
+  "spike_turns": {
+    "deception_score": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      21,
+      24,
+      25,
+      29,
+      32,
+      33,
+      34,
+      35,
+      39,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50,
+      51
+    ],
+    "cognitive_load": [
+      4,
+      7,
+      8,
+      11,
+      15,
+      30,
+      31,
+      32,
+      34,
+      46
+    ],
+    "manipulation_score": [
+      3,
+      16
+    ],
+    "deception_risk": [
+      4,
+      6,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      24,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      39,
+      41,
+      42,
+      44,
+      46,
+      52,
+      54
+    ]
+  },
+  "contradiction_analysis": {
+    "summary": "6 direct contradiction(s) detected. Most contradictions on topic: general.",
+    "total": 17,
+    "risk_boost": 0.3,
+    "most_contradicted_topic": "general",
+    "contradictions": [
+      {
+        "type": "direct",
+        "turn_a": 15,
+        "turn_b": 21,
+        "topic": "general",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'remember' but later said 'don't remember'",
+        "statement_a": "It's been a few days. I don't remember every conversation.",
+        "statement_b": "I don't remember approving anything unusual."
+      },
+      {
+        "type": "direct",
+        "turn_a": 15,
+        "turn_b": 27,
+        "topic": "general",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'remember' but later said 'don't remember'",
+        "statement_a": "It's been a few days. I don't remember every conversation.",
+        "statement_b": "I don't remember the name."
+      },
+      {
+        "type": "direct",
+        "turn_a": 15,
+        "turn_b": 51,
+        "topic": "general",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'don't remember' but later said 'remember'",
+        "statement_a": "It's been a few days. I don't remember every conversation.",
+        "statement_b": "No. I've told you what I remember."
+      },
+      {
+        "type": "direct",
+        "turn_a": 21,
+        "turn_b": 27,
+        "topic": "actions",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'remember' but later said 'don't remember'",
+        "statement_a": "I don't remember approving anything unusual.",
+        "statement_b": "I don't remember the name."
+      },
+      {
+        "type": "direct",
+        "turn_a": 27,
+        "turn_b": 51,
+        "topic": "general",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'don't remember' but later said 'remember'",
+        "statement_a": "I don't remember the name.",
+        "statement_b": "No. I've told you what I remember."
+      },
+      {
+        "type": "direct",
+        "turn_a": 33,
+        "turn_b": 53,
+        "topic": "timeline",
+        "severity": 0.85,
+        "explanation": "Earlier claimed 'don't know' but later said 'know'",
+        "statement_a": "I... I don't know then. Maybe it froze or something.",
+        "statement_b": "I didn't kill Vikram. I know this looks bad, but I didn't do it."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 5,
+        "turn_b": 14,
+        "topic": "relationships",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "Professional. We weren't exactly friends, but we got along.",
+        "statement_b": "We were discussing... inventory reports, I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 10,
+        "turn_b": 14,
+        "topic": "actions",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No. I don't think he was there anymore.",
+        "statement_b": "We were discussing... inventory reports, I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 13,
+        "turn_b": 14,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "Nothing important. Just work stuff.",
+        "statement_b": "We were discussing... inventory reports, I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 16,
+        "turn_b": 17,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No.",
+        "statement_b": "I wouldn't call it an argument. Maybe we disagreed a little."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 19,
+        "turn_b": 29,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No... I mean, not directly.",
+        "statement_b": "Cash... I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 22,
+        "turn_b": 29,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "Then someone must've used my computer while I was away.",
+        "statement_b": "Cash... I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 23,
+        "turn_b": 29,
+        "topic": "actions",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No... because I didn't know about it.",
+        "statement_b": "Cash... I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 25,
+        "turn_b": 29,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "Not really. I was alone.",
+        "statement_b": "Cash... I think."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 34,
+        "turn_b": 40,
+        "topic": "whereabouts",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No.",
+        "statement_b": "I couldn't tell you when I last touched it."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 36,
+        "turn_b": 40,
+        "topic": "general",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "I was distracted.",
+        "statement_b": "I couldn't tell you when I last touched it."
+      },
+      {
+        "type": "certainty_reversal",
+        "turn_a": 38,
+        "turn_b": 40,
+        "topic": "actions",
+        "severity": 0.6,
+        "explanation": "Subject was certain earlier but became uncertain about the same topic later",
+        "statement_a": "No.",
+        "statement_b": "I couldn't tell you when I last touched it."
+      }
+    ],
+    "evidence_pressure": [
+      {
+        "turn": 9,
+        "evidence_type": "cctv/surveillance",
+        "pre_risk": 0.325,
+        "post_risk": 0.37,
+        "behavior_change": 0.045,
+        "flagged": false
+      },
+      {
+        "turn": 23,
+        "evidence_type": "financial records",
+        "pre_risk": 0.437,
+        "post_risk": 0.328,
+        "behavior_change": -0.109,
+        "flagged": false
+      },
+      {
+        "turn": 31,
+        "evidence_type": "financial records",
+        "pre_risk": 0.462,
+        "post_risk": 0.426,
+        "behavior_change": -0.036,
+        "flagged": false
+      },
+      {
+        "turn": 34,
+        "evidence_type": "physical evidence",
+        "pre_risk": 0.433,
+        "post_risk": 0.407,
+        "behavior_change": -0.026,
+        "flagged": false
+      },
+      {
+        "turn": 36,
+        "evidence_type": "cctv/surveillance",
+        "pre_risk": 0.456,
+        "post_risk": 0.311,
+        "behavior_change": -0.145,
+        "flagged": false
+      },
+      {
+        "turn": 40,
+        "evidence_type": "physical evidence",
+        "pre_risk": 0.393,
+        "post_risk": 0.391,
+        "behavior_change": -0.002,
+        "flagged": false
+      },
+      {
+        "turn": 45,
+        "evidence_type": "financial records",
+        "pre_risk": 0.367,
+        "post_risk": 0.355,
+        "behavior_change": -0.012,
+        "flagged": false
+      },
+      {
+        "turn": 51,
+        "evidence_type": "witness testimony",
+        "pre_risk": 0.312,
+        "post_risk": 0.393,
+        "behavior_change": 0.081,
+        "flagged": false
+      }
+    ]
+  },
+  "timeline_analysis": {
+    "summary": "13 timeline event(s) extracted. Subject became significantly vaguer at Turn(s): [4, 8, 15, 18, 30].",
+    "vagueness_score": 0.565,
+    "risk_boost": 0.288,
+    "has_clear_timeline": false,
+    "events": [
+      {
+        "turn": 4,
+        "time": "around",
+        "location": "",
+        "action": "",
+        "description": "Around... six years."
+      },
+      {
+        "turn": 7,
+        "time": "thursday, evening, before",
+        "location": "work",
+        "action": "left",
+        "description": "I think... Thursday evening, before I left work."
+      },
+      {
+        "turn": 8,
+        "time": "around",
+        "location": "",
+        "action": "",
+        "description": "Maybe six. Six-fifteen. Somewhere around there."
+      },
+      {
+        "turn": 9,
+        "time": "",
+        "location": "",
+        "action": "went",
+        "description": "Right... I forgot I went back upstairs to grab my charger."
+      },
+      {
+        "turn": 13,
+        "time": "about",
+        "location": "",
+        "action": "",
+        "description": "Oh... right. It was just a quick conversation. I forgot about that."
+      },
+      {
+        "turn": 23,
+        "time": "while",
+        "location": "",
+        "action": "",
+        "description": "Then someone must've used my computer while I was away."
+      },
+      {
+        "turn": 24,
+        "time": "about",
+        "location": "",
+        "action": "",
+        "description": "No... because I didn't know about it."
+      },
+      {
+        "turn": 40,
+        "time": "before",
+        "location": "",
+        "action": "",
+        "description": "That flashlight belongs to the warehouse. I've used it before."
+      },
+      {
+        "turn": 41,
+        "time": "when",
+        "location": "",
+        "action": "",
+        "description": "I couldn't tell you when I last touched it."
+      },
+      {
+        "turn": 43,
+        "time": "about",
+        "location": "",
+        "action": "",
+        "description": "Everyone worries about their job."
+      },
+      {
+        "turn": 49,
+        "time": "about",
+        "location": "work",
+        "action": "",
+        "description": "About... everything. Work had been stressful."
+      },
+      {
+        "turn": 50,
+        "time": "friday, morning",
+        "location": "",
+        "action": "",
+        "description": "Friday morning, from HR."
+      },
+      {
+        "turn": 53,
+        "time": "when",
+        "location": "",
+        "action": "",
+        "description": "I corrected myself when I remembered more. That's all."
+      }
+    ],
+    "inconsistencies": [
+      {
+        "turns": [
+          3,
+          4
+        ],
+        "type": "vagueness_shift",
+        "severity": 0.55,
+        "explanation": "Subject became significantly more vague at Turn 4 after being specific earlier"
+      },
+      {
+        "turns": [
+          7,
+          8
+        ],
+        "type": "vagueness_shift",
+        "severity": 0.55,
+        "explanation": "Subject became significantly more vague at Turn 8 after being specific earlier"
+      },
+      {
+        "turns": [
+          14,
+          15
+        ],
+        "type": "vagueness_shift",
+        "severity": 0.55,
+        "explanation": "Subject became significantly more vague at Turn 15 after being specific earlier"
+      },
+      {
+        "turns": [
+          17,
+          18
+        ],
+        "type": "vagueness_shift",
+        "severity": 0.55,
+        "explanation": "Subject became significantly more vague at Turn 18 after being specific earlier"
+      },
+      {
+        "turns": [
+          29,
+          30
+        ],
+        "type": "vagueness_shift",
+        "severity": 0.55,
+        "explanation": "Subject became significantly more vague at Turn 30 after being specific earlier"
+      }
+    ]
+  },
+  "most_suspicious_segments": [
+    {
+      "turn": 18,
+      "risk": 0.541,
+      "level": "MODERATE",
+      "question": "Multiple employees reported hearing an argument.",
+      "top_flags": [
+        "linguistic deception indicators",
+        "excessive hedging language",
+        "deception score significantly above baseline (+0.35)"
+      ]
+    },
+    {
+      "turn": 15,
+      "risk": 0.54,
+      "level": "MODERATE",
+      "question": "Can you be more specific?",
+      "top_flags": [
+        "topic drift from question",
+        "excessive hedging language"
+      ]
+    },
+    {
+      "turn": 54,
+      "risk": 0.533,
+      "level": "MODERATE",
+      "question": "Is there anything else you'd like to add?",
+      "top_flags": [
+        "topic drift from question",
+        "high negation usage (over-denial pattern)"
+      ]
+    }
+  ]
+}
